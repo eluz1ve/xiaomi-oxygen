@@ -1,0 +1,2 @@
+Ubuntu Touch port for Xiaomi Mi Max 2 (oxygen): https://github.com/eluz1ve/xiaomi-oxygen
+Placeholder: halium-generic-adaptation-build-tools copies overlay/* unconditionally; real overlay files come with Lomiri bring-up.
